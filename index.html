@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anvar Nosirov, SDET Engineer</title>
+  <meta name="description" content="Anvar Nosirov is an SDET Engineer who builds automated testing for electronic trading systems.">
+  <meta name="theme-color" content="#0c2730">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <a class="skip" href="#experience">Skip to experience</a>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="scrim" aria-hidden="true"></div>
+
+  <header class="bar">
+    <a class="name" href="#top">Anvar Nosirov</a>
+    <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Sections">
+      <a href="#test">Test a message</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button type="button" id="motion" aria-pressed="false">Pause motion</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="top" class="hero" data-cam="hero">
+      <div class="hero-copy">
+        <h1>Anvar Nosirov</h1>
+        <p class="lede">I test trading systems before the market does.</p>
+        <p>SDET Engineer at Octaura in New York. Every order on this bridge is heading for production. The gate stops the bad ones.</p>
+        <div class="actions">
+          <button type="button" class="primary needs-3d" id="play">Work the gate yourself</button>
+          <a class="secondary" href="#experience">See my experience</a>
+        </div>
+        <p class="hint needs-3d">Select any order to read it. Drag to look around.</p>
+      </div>
+    </section>
+
+    <section id="test" data-cam="test">
+      <div class="panel">
+        <h2>Test a message</h2>
+        <p>FIX is the language trading systems use to send orders. Build one, break it if you like, and send it through the gate.</p>
+        <form id="fix-form">
+          <div class="fields">
+            <label>Side<select name="side"><option value="1">Buy</option><option value="2">Sell</option></select></label>
+            <label>Symbol<input name="symbol" value="SPY" maxlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
+            <label>Quantity<input name="qty" type="number" value="100" min="1" max="1000000" step="1"></label>
+            <label>Limit price<input name="price" type="number" value="412.50" min="0.01" step="0.01"></label>
+          </div>
+          <label>Break something
+            <select name="fault">
+              <option value="none">Leave it valid</option>
+              <option value="checksum">Wrong checksum</option>
+              <option value="length">Wrong body length</option>
+              <option value="symbol">Missing symbol</option>
+              <option value="quantity">Negative quantity</option>
+              <option value="price">Limit order with no price</option>
+            </select>
+          </label>
+          <label>Message, edit it by hand if you like
+            <textarea name="raw" rows="4" maxlength="2000" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+          </label>
+          <div class="actions"><button class="primary">Send to the gate</button></div>
+          <p id="verdict" class="verdict" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="experience" data-cam="exp1">
+      <article class="panel">
+        <h2>Experience</h2>
+        <h3>SDET Engineer, Octaura</h3>
+        <p class="when">Nov 2024 to present. New York, NY</p>
+        <p class="stat"><strong>35%</strong> more end-to-end test coverage across multiple projects</p>
+        <ul>
+          <li>Led end-to-end validation of the firm’s FIX protocol engine with PyTest and QuickFIX, improving message reliability and reducing session instability across multiple asset classes.</li>
+          <li>Developed a scalable, fixture-based testing framework with TypeScript and Playwright.</li>
+          <li>Designed and ran automated validation for the FIX, database, API and UI layers.</li>
+        </ul>
+        <details><summary>More from Octaura</summary><ul>
+          <li>Integrated automated testing into CI/CD with GitHub Actions and Docker-based environments to support zero-regression deployments.</li>
+          <li>Used observability tooling including Grafana to monitor systems, investigate failures and improve release confidence.</li>
+          <li>Supported cloud-native testing across AWS instances, validating deployment readiness and service reliability.</li>
+          <li>Worked with product, development and support teams to troubleshoot, reproduce and certify FIX workflows and client integrations.</li>
+        </ul></details>
+      </article>
+    </section>
+
+    <section data-cam="exp2">
+      <article class="panel">
+        <h3>QA Engineer, DASH Financial Technologies</h3>
+        <p class="when">Mar 2022 to Nov 2024. Jersey City, NJ</p>
+        <p class="stat"><strong>45%</strong> shorter manual testing cycles, through Python automation</p>
+        <ul>
+          <li>Managed QA certification testing for order management and algorithmic trading systems supporting equities and options.</li>
+          <li>Developed test harnesses for FIX sessions, market data feeds and smart order routing, validating compliance with exchange protocols.</li>
+          <li>Ran full-cycle client onboarding and certification testing before production deployment.</li>
+        </ul>
+        <details><summary>More from DASH</summary><ul>
+          <li>Integrated automated quality checks into CI/CD pipelines and deployments with Bitbucket and Octopus Cloud.</li>
+          <li>Used Docker environments for reproducible testing and streamlined deployment validation.</li>
+          <li>Used Elasticsearch for diagnostics, monitoring, log analysis and failure triage across distributed systems.</li>
+          <li>Partnered with developers to isolate, reproduce and resolve FIX message-level defects.</li>
+        </ul></details>
+      </article>
+    </section>
+
+    <section data-cam="exp3">
+      <article class="panel">
+        <h3>Data Analyst, Scoutfy</h3>
+        <p class="when">Apr 2021 to Mar 2022. São Paulo, Brazil</p>
+        <ul>
+          <li>Extracted and transformed data at scale with Selenium and BeautifulSoup to support data-driven decisions.</li>
+          <li>Built and maintained automated data pipelines and transformation scripts that protected data quality and integrity.</li>
+        </ul>
+        <h3 class="spaced">Education</h3>
+        <p>Bachelor of Science in Cybersecurity<br>Baruch College, CUNY</p>
+      </article>
+    </section>
+
+    <section id="skills" data-cam="skills">
+      <div class="panel wide">
+        <div class="row"><h2>Skills</h2><button type="button" class="secondary" id="light-all">Light the whole skyline</button></div>
+        <p id="skill-note" role="status">Each skill lights a building. Pick one to see where I used it.</p>
+        <!--skills-->
+      </div>
+    </section>
+
+    <section id="certifications" class="full" data-cam="certs">
+      <div class="panel full-inner">
+        <h2>Certifications</h2>
+        <ul class="certs"><!--certs--></ul>
+      </div>
+    </section>
+
+    <section id="projects" data-cam="projects">
+      <div class="panel">
+        <h2>Projects</h2>
+        <!--projects-->
+      </div>
+    </section>
+
+    <section id="contact" data-cam="contact">
+      <div class="panel contact">
+        <img src="./anvar.jpg" width="144" height="144" alt="Portrait of Anvar Nosirov in a dark suit and tie" loading="lazy">
+        <h2>Get in touch</h2>
+        <p><a class="mail" href="mailto:anvar.nosirov07@gmail.com">anvar.nosirov07@gmail.com</a></p>
+        <p class="links"><a href="https://www.linkedin.com/in/anvarnosirov/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/raviosovrann" target="_blank" rel="noopener">GitHub</a></p>
+      </div>
+    </section>
+  </main>
+
+  <aside id="readout" hidden aria-label="Selected order">
+    <button type="button" id="readout-close" aria-label="Close order">Close</button>
+    <p id="readout-verdict" class="verdict" role="status"></p>
+    <code id="readout-text"></code>
+  </aside>
+
+  <div id="game" hidden role="region" aria-label="Work the gate">
+    <div class="game-top">
+      <dl>
+        <div><dt>Time</dt><dd id="g-time">40</dd></div>
+        <div><dt>Stopped</dt><dd id="g-caught">0</dd></div>
+        <div><dt>Got through</dt><dd id="g-escaped">0</dd></div>
+        <div><dt>False alarms</dt><dd id="g-false">0</dd></div>
+      </dl>
+      <button type="button" class="secondary" id="g-quit">Quit</button>
+    </div>
+    <div class="game-bottom">
+      <p id="g-help">Automation is off. Stop the red, tumbling orders before the tower.</p>
+      <button type="button" class="primary" id="g-reject">Reject bracketed order <kbd>Space</kbd></button>
+    </div>
+  </div>
+
+  <dialog id="result" aria-labelledby="result-title">
+    <h2 id="result-title" tabindex="-1" autofocus></h2>
+    <p id="result-body"></p>
+    <div class="actions">
+      <button type="button" class="primary" id="again">Play again</button>
+      <button type="button" class="secondary" id="done">Turn automation back on</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
